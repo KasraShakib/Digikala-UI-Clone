@@ -1,5 +1,5 @@
 import React from "react";
-import Header from "./components/header";
+import Header from "./components/Header";
 import Stories from "./components/Stories";
 import MainBanner from "./components/MainBanner";
 import FirstOption from "./components/FirstOptions";
